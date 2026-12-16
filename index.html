@@ -3,113 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Syed Zohaib Tirmizi · Software Developer</title>
+<meta name="theme-color" content="#10232a">
+<title>Syed Zohaib Tirmizi, software developer</title>
 <meta name="description" content="Portfolio of Syed Zohaib Tirmizi: AI-powered web apps, workflow automations and websites.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(x){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6f7fb;--surface:#fff;--ink:#101a33;--muted:#53607a;--line:#dde2ee;--accent:#2346d8;--soft:#eaeefc;--on:#fff}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1020;--surface:#131a2d;--ink:#eaeefb;--muted:#a3aecb;--line:#27314d;--accent:#8fa6ff;--soft:#1b2542;--on:#0b1020;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0b1020;--surface:#131a2d;--ink:#eaeefb;--muted:#a3aecb;--line:#27314d;--accent:#8fa6ff;--soft:#1b2542;--on:#0b1020;color-scheme:dark}
+:root{--bg:#10232a;--panel:#163038;--line:#2b4a53;--ink:#edf2ef;--muted:#a3bcbd;--amber:#ffb454;--teal:#7fd1c1;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--bg);color:var(--ink);font:400 16px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:break-word}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;text-wrap:balance}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{width:100%;max-width:1080px;margin-inline:auto;padding-inline:20px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.65 "Schibsted Grotesk",system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,h4{line-height:1.12;text-wrap:balance}
+a{color:var(--teal);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--amber)}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+ul,ol{list-style:none}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:24px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;gap:8px 20px;padding-block:12px}
-.brand{font-weight:600;margin-right:auto;color:var(--ink);text-decoration:none;white-space:nowrap}
-nav{display:flex;gap:20px;font-size:15px;overflow-x:auto}
-nav a{color:var(--muted);text-decoration:none;white-space:nowrap;padding:2px}
-nav a:hover{color:var(--accent)}
-#theme{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit;font-size:14px}
-header.hero{padding-block:80px 64px}
-.kicker{color:var(--accent);font-weight:600;letter-spacing:.02em}
-h1{font-size:clamp(40px,8vw,76px);font-weight:800;letter-spacing:-.025em;margin:10px 0 18px}
-.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:62ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 20px;font-weight:600;text-decoration:none}
-.btn:hover{border-color:var(--accent)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on)}
-section{padding-block:48px}
-h2{font-size:clamp(26px,4vw,34px);margin-bottom:28px}
-h2::after{content:"";display:block;width:48px;height:4px;border-radius:2px;background:var(--accent);margin-top:12px}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
-.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));margin-bottom:18px}
-.card{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;transition:transform .15s,border-color .15s}
-.card:hover{border-color:var(--accent);transform:translateY(-3px)}
-.card.big{border-top:4px solid var(--accent)}
-.card h3{font-size:21px}
-.card p{color:var(--muted);font-size:15px}
-.card .note{font-size:12px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.05em}
-.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
-.tags li{background:var(--soft);border-radius:999px;padding:3px 11px;font-size:13px}
-.code{margin-top:auto;font-weight:600;font-size:14px;text-decoration:none}
-.code:hover{text-decoration:underline}
-.cols{display:grid;gap:0 56px;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
-.timeline{list-style:none;border-left:2px solid var(--line)}
-.timeline>li{position:relative;padding:0 0 32px 26px}
-.timeline>li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
-.timeline h3{font-size:19px}
-.when{font-size:13px;font-weight:600;color:var(--accent)}
-.where{color:var(--muted);font-size:15px}
-.timeline ul{margin:10px 0 0 18px;color:var(--muted);font-size:15px}
-.timeline ul li{margin-bottom:5px}
-.skills{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
-.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
-.skill h3{font-size:17px;margin-bottom:12px}
-.sites{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
-.site{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:var(--ink)}
-.site:hover{border-color:var(--accent)}
-.site h3{font-size:16px;margin-bottom:4px}
-.site h3 span{color:var(--accent)}
-.site p{color:var(--muted);font-size:13.5px;line-height:1.5}
-footer{border-top:1px solid var(--line);padding-block:56px 40px;margin-top:40px}
-footer p{color:var(--muted);max-width:56ch}
-footer small{display:block;margin-top:36px;color:var(--muted)}
-@media (max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.bar .wrap{flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;gap:8px;font-size:14px;overflow:visible;flex-wrap:wrap}header.hero{padding-block:48px 32px}section{padding-block:32px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 28px;padding-top:24px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:center;padding-block:72px 96px}
+h1{font-size:clamp(46px,7.4vw,92px);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:46ch;margin-top:28px}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:32px;font-weight:500}
+.button{background:var(--amber);color:var(--bg);padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:700}
+.button:hover{background:var(--teal);color:var(--bg)}
+.map>p{display:inline-block;border:2px solid var(--amber);border-radius:999px;padding:8px 20px;font-weight:700}
+.map ul{margin-left:28px;padding-top:6px}
+.map li{position:relative;padding:14px 0 0 40px}
+.map li::before{content:"";position:absolute;left:0;top:-6px;bottom:0;width:2px;background:var(--line)}
+.map li:last-child::before{bottom:auto;height:54px}
+.map li::after{content:"";position:absolute;left:2px;top:47px;width:38px;height:2px;background:repeating-linear-gradient(90deg,var(--amber) 0 6px,transparent 6px 12px);animation:run 1s linear infinite}
+@keyframes run{to{background-position:12px 0}}
+.map a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 18px;text-decoration:none;color:var(--ink);font-weight:700}
+.map a span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+.map a:hover{border-color:var(--amber)}
+section{padding-block:64px;border-top:1px solid var(--line)}
+h2{font-size:clamp(32px,4.4vw,48px);font-weight:800;letter-spacing:-.025em;margin-bottom:40px}
+h3{font-size:clamp(25px,3vw,32px);letter-spacing:-.015em;margin-bottom:14px}
+h4{font-size:20px}
+.sub{font-size:20px;font-weight:700;color:var(--amber);margin:56px 0 4px}
+.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;background:var(--panel);border-radius:14px;padding:40px;margin-bottom:24px}
+.feature p{max-width:56ch}
+.stack{color:var(--muted);font-size:14.5px;margin-top:12px}
+.code{display:inline-block;margin-top:12px;font-weight:500}
+.pipe li{position:relative;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:10px 16px;font-size:15px}
+.pipe li+li{margin-top:22px}
+.pipe li+li::before{content:"";position:absolute;left:24px;top:-23px;height:22px;width:2px;background:var(--teal)}
+.pipe li:last-child{border-color:var(--teal)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:10px 56px;padding:28px 0;border-bottom:1px solid var(--line)}
+.row p{max-width:66ch}
+.note{color:var(--muted);font-size:14.5px;margin-top:6px}
+.role{font-weight:700;font-size:18px}
+.row ul{list-style:disc;padding-left:18px;margin-top:12px;color:var(--muted)}
+.row li{margin-bottom:6px;max-width:66ch}
+dl>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 56px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:700}
+dd{color:var(--muted)}
+.sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:28px 40px}
+.sites a{font-weight:700;font-size:18px}
+.sites p{color:var(--muted);font-size:14.5px;line-height:1.55;margin-top:4px}
+footer{border-top:1px solid var(--line);padding-block:80px 64px}
+footer h2{margin-bottom:16px}
+.mail{display:inline-block;font-size:clamp(22px,4.4vw,46px);font-weight:800;letter-spacing:-.02em;color:var(--amber);overflow-wrap:anywhere}
+@media (max-width:820px){.hero,.feature{grid-template-columns:minmax(0,1fr);gap:40px}.hero{padding-block:40px 56px}.row,dl>div{grid-template-columns:minmax(0,1fr)}.feature{padding:24px}section{padding-block:48px}nav{justify-content:space-between;gap:8px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="bar"><div class="wrap">
-  <a class="brand" href="#top">Zohaib Tirmizi</a>
-  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#websites">Websites</a><a href="#contact">Contact</a></nav>
-  <button id="theme" type="button">Dark</button>
-</div></div>
-<main id="top">
+<nav class="wrap" aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#websites">Websites</a><a href="#contact">Contact</a></nav>
+<main>
 <header class="hero wrap">
-  <p class="kicker">Junior Software Developer · Based in Pakistan</p>
-  <h1>Syed Zohaib Tirmizi</h1>
-  <p class="lead">I build AI-powered web apps and workflow automations with Python, React, FastAPI and Make.com. Freelance web developer since 2021, with work for clients in the United States. BS Financial Technologies student, graduating June 2027.</p>
-  <div class="actions"><a class="btn primary" href="mailto:zohaib17.10@outlook.com">Email me</a><a class="btn" href="https://github.com/zohaib1710" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/syed-zohaib-tirmizi-408673228" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div>
+    <h1>Syed Zohaib Tirmizi</h1>
+    <p class="lead">Junior Software Developer in Pakistan. I build AI-powered web apps and workflow automations, and I have freelanced on websites since 2021, including for clients in the United States.</p>
+    <div class="contact"><a class="button" href="mailto:zohaib17.10@outlook.com">Email me</a><a href="https://github.com/zohaib1710" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/syed-zohaib-tirmizi-408673228" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="map">
+    <p>What I build</p>
+    <ul>
+      <li><a href="#experience">Automations<span>Make.com, n8n, Zapier</span></a></li>
+      <li><a href="#projects">AI web apps<span>React, FastAPI, language models</span></a></li>
+      <li><a href="#client">Business systems<span>Node.js, PostgreSQL, Supabase</span></a></li>
+      <li><a href="#websites">Websites and stores<span>WordPress, Shopify, custom builds</span></a></li>
+    </ul>
+  </div>
 </header>
-<section class="wrap" id="projects"><h2>Projects</h2>
-  <div class="grid two"><article class="card big"><h3>AI Workflow Builder</h3><p>Turns a plain-language business process into an editable flowchart, with accounts, version history, collaboration and export. Model output is validated before it is shown.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>React Flow</li><li>FastAPI</li><li>Supabase</li><li>Groq</li><li>OpenAI</li></ul></article><article class="card big"><h3>Speaker Recognition</h3><p>Identifies an enrolled speaker in live meetings and labels the transcript for analysis.</p><ul class="tags"><li>Python</li><li>SpeechBrain</li><li>AssemblyAI</li><li>OpenAI</li></ul><a class="code" href="https://github.com/zohaib1710/speaker-verification" target="_blank" rel="noopener">View code<span class="sr"> for Speaker Recognition</span> ↗</a></article></div>
-  <div class="grid"><article class="card "><p class="note">Property sales client · co-developed</p><h3>Shop Sales Recovery System</h3><p>Tracks installment payments on sold shops, with pending, overdue and complete status, automatic late fees, follow-ups, role-based access, printing and encrypted nightly backups.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>GitHub Actions</li></ul></article><article class="card "><p class="note">Client project</p><h3>Investment Platform</h3><p>Public site, investor dashboard and admin panel covering identity verification, deposits, withdrawals, referral commissions and profit distribution.</p><ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>Resend</li><li>Zod</li></ul></article><article class="card "><p class="note">Prototype</p><h3>InvoiceChain</h3><p>Invoice financing prototype with seller, buyer, investor and platform dashboards.</p><ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>MultiChain</li></ul><a class="code" href="https://github.com/zohaib1710/invoicechain-demo" target="_blank" rel="noopener">View code<span class="sr"> for InvoiceChain</span> ↗</a></article><article class="card "><h3>FloodLens</h3><p>A 3D village flood simulation where rescue vehicles reroute as roads flood, with a live dashboard and flood impact forecasts trained on synthetic data.</p><ul class="tags"><li>Unity</li><li>C#</li><li>Python</li><li>Streamlit</li><li>scikit-learn</li></ul><a class="code" href="https://github.com/zohaib1710/floodlens" target="_blank" rel="noopener">View code<span class="sr"> for FloodLens</span> ↗</a></article><article class="card "><h3>Meeting Transcript Analyzer</h3><p>Produces summaries, action items and CRM tasks, and answers questions about a meeting.</p><ul class="tags"><li>FastAPI</li><li>Streamlit</li><li>Groq</li><li>Llama 3.1</li></ul><a class="code" href="https://github.com/zohaib1710/meeting-transcript-analyzer" target="_blank" rel="noopener">View code<span class="sr"> for Meeting Transcript Analyzer</span> ↗</a></article><article class="card "><h3>Stock Information App</h3><p>Company profiles, financial ratios and historical returns.</p><ul class="tags"><li>Next.js</li><li>FastAPI</li><li>Market data APIs</li></ul><a class="code" href="https://github.com/zohaib1710/stock-info-dashboard" target="_blank" rel="noopener">View code<span class="sr"> for Stock Information App</span> ↗</a></article><article class="card "><h3>Shopify Theme</h3><p>Online Store 2.0 theme with cart drawer, search and product filters.</p><ul class="tags"><li>Liquid</li><li>CSS</li><li>JavaScript</li></ul><a class="code" href="https://github.com/zohaib1710/shopify-demo-theme" target="_blank" rel="noopener">View code<span class="sr"> for Shopify Theme</span> ↗</a></article><article class="card "><h3>GoHighLevel White Label</h3><p>Custom branding across the GoHighLevel interface.</p><ul class="tags"><li>CSS</li><li>JavaScript</li></ul></article></div>
-</section>
-<section class="wrap" id="experience"><div class="cols">
-  <div><h2>Experience</h2><ol class="timeline"><li><p class="when">2026 – Present</p><h3>Junior Software Developer</h3><p class="where">Systemapic</p><ul><li>Contributed to client and internal projects covering automation, CRM configuration and AI web applications.</li><li>Built AI-powered web apps for visualising automation workflows and qualifying leads.</li><li>Maintained and troubleshot Make.com automations for clients, investigating errors, stabilising workflows and improving reliability.</li><li>Developed an AI case study generation and publishing system integrated with ClickUp, an AI blog agent and a RAG-based knowledge-base chatbot.</li><li>Set up and restructured email campaign automations and configured CRM workflows and white-labelling in GoHighLevel.</li></ul></li><li><p class="when">2021 – Present</p><h3>Freelance Web Developer</h3><p class="where">Self-employed</p><ul><li>Built and delivered client websites and backend features.</li><li>Managed projects independently from requirements to delivery.</li></ul></li></ol></div>
-  <div><h2>Education</h2><ol class="timeline"><li><p class="when">Aug 2023 – Jun 2027 (expected)</p><h3>BS Financial Technologies</h3><p class="where">FAST-NUCES · CGPA 3.54 · 7 semesters completed</p></li><li><p class="when">2021 – 2023</p><h3>Intermediate, Pre-Engineering</h3><p class="where">SM Government Science College</p></li><li><p class="when">2021</p><h3>Matriculation</h3><p class="where">Karachi Public School</p></li></ol></div>
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <article class="feature"><div><h3>AI Workflow Builder</h3><p>Turns a plain-language business process into an editable flowchart, with accounts, version history, collaboration and export. Model output is validated before it is shown.</p><p class="stack">React, TypeScript, React Flow, FastAPI, Supabase, Groq, OpenAI</p></div><ol class="pipe" aria-label="How AI Workflow Builder works"><li>Describe the process</li><li>Model drafts the steps</li><li>Output is validated</li><li>Edit the flowchart</li></ol></article><article class="feature"><div><h3>Speaker Recognition</h3><p>Identifies an enrolled speaker in live meetings and labels the transcript for analysis.</p><p class="stack">Python, SpeechBrain, AssemblyAI, OpenAI</p><a class="code" href="https://github.com/zohaib1710/speaker-verification" target="_blank" rel="noopener">Read the code<span class="sr"> for Speaker Recognition</span></a></div><ol class="pipe" aria-label="How Speaker Recognition works"><li>Enrol a voice</li><li>Join a live meeting</li><li>Recognise the speaker</li><li>Labelled transcript</li></ol></article>
+  <h3 class="sub" id="client">Client and platform work</h3>
+  <article class="row"><div class="name"><h4>Shop Sales Recovery System</h4><p class="note">Property sales client, co-developed</p></div><div><p>Tracks installment payments on sold shops, with pending, overdue and complete status, automatic late fees, follow-ups, role-based access, printing and encrypted nightly backups.</p><p class="stack">React, TypeScript, Node.js, Express, PostgreSQL, GitHub Actions</p></div></article><article class="row"><div class="name"><h4>Investment Platform</h4><p class="note">Client project</p></div><div><p>Public site, investor dashboard and admin panel covering identity verification, deposits, withdrawals, referral commissions and profit distribution.</p><p class="stack">Next.js, React, TypeScript, Supabase, Resend, Zod</p></div></article><article class="row"><div class="name"><h4>GoHighLevel White Label</h4></div><div><p>Custom branding across the GoHighLevel interface.</p><p class="stack">CSS, JavaScript</p></div></article>
+  <h3 class="sub">With public code</h3>
+  <article class="row"><div class="name"><h4>InvoiceChain</h4></div><div><p>Invoice financing prototype with seller, buyer, investor and platform dashboards.</p><p class="stack">Flask, SQLite, MultiChain</p><a class="code" href="https://github.com/zohaib1710/invoicechain-demo" target="_blank" rel="noopener">Read the code<span class="sr"> for InvoiceChain</span></a></div></article><article class="row"><div class="name"><h4>FloodLens</h4></div><div><p>A 3D village flood simulation where rescue vehicles reroute as roads flood, with a live dashboard and flood impact forecasts trained on synthetic data.</p><p class="stack">Unity, C#, Python, Streamlit, scikit-learn</p><a class="code" href="https://github.com/zohaib1710/floodlens" target="_blank" rel="noopener">Read the code<span class="sr"> for FloodLens</span></a></div></article><article class="row"><div class="name"><h4>Meeting Transcript Analyzer</h4></div><div><p>Produces summaries, action items and CRM tasks, and answers questions about a meeting.</p><p class="stack">FastAPI, Streamlit, Groq, Llama 3.1</p><a class="code" href="https://github.com/zohaib1710/meeting-transcript-analyzer" target="_blank" rel="noopener">Read the code<span class="sr"> for Meeting Transcript Analyzer</span></a></div></article><article class="row"><div class="name"><h4>Stock Information App</h4></div><div><p>Company profiles, financial ratios and historical returns.</p><p class="stack">Next.js, FastAPI, market data APIs</p><a class="code" href="https://github.com/zohaib1710/stock-info-dashboard" target="_blank" rel="noopener">Read the code<span class="sr"> for Stock Information App</span></a></div></article><article class="row"><div class="name"><h4>Shopify Theme</h4></div><div><p>Online Store 2.0 theme with cart drawer, search and product filters.</p><p class="stack">Liquid, CSS, JavaScript</p><a class="code" href="https://github.com/zohaib1710/shopify-demo-theme" target="_blank" rel="noopener">Read the code<span class="sr"> for Shopify Theme</span></a></div></article>
 </div></section>
-<section class="wrap" id="skills"><h2>Skills</h2><div class="skills"><div class="skill"><h3>Languages</h3><ul class="tags"><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>PHP</li><li>C#</li><li>HTML</li><li>CSS</li></ul></div><div class="skill"><h3>Front end</h3><ul class="tags"><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>React Flow</li><li>shadcn/ui</li><li>WordPress</li><li>Shopify Liquid</li></ul></div><div class="skill"><h3>Back end</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Webhooks</li></ul></div><div class="skill"><h3>Automation</h3><ul class="tags"><li>Make.com</li><li>n8n</li><li>Zapier</li></ul></div><div class="skill"><h3>AI</h3><ul class="tags"><li>AI agents</li><li>RAG chatbots</li><li>LLM integration</li><li>Speaker verification</li><li>scikit-learn</li></ul></div><div class="skill"><h3>Data</h3><ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>SQLite</li><li>Database design</li></ul></div><div class="skill"><h3>Business tools</h3><ul class="tags"><li>GoHighLevel</li><li>ClickUp</li><li>Monday.com</li></ul></div><div class="skill"><h3>Tools</h3><ul class="tags"><li>Git</li><li>GitHub Actions</li><li>Vercel</li><li>Unity</li></ul></div></div></section>
-<section class="wrap" id="websites"><h2>Client websites</h2><div class="sites"><a class="site" href="https://www.markcentralpro.com/" target="_blank" rel="noopener"><h3>Mark Central Pro <span aria-hidden="true">↗</span></h3><p>Trademark and business services site with a multi-step inquiry form and a rebrand.</p></a><a class="site" href="https://flobookpublishers.com/" target="_blank" rel="noopener"><h3>FLO Book Publishers <span aria-hidden="true">↗</span></h3><p>Publishing services site with email lead forms and speed optimisation.</p></a><a class="site" href="https://usautoandtire.com/" target="_blank" rel="noopener"><h3>US Auto and Tire <span aria-hidden="true">↗</span></h3><p>Auto repair site with service pages and a protected appointment form.</p></a><a class="site" href="https://talecraftpublishers.com/" target="_blank" rel="noopener"><h3>Talecraft Publishers <span aria-hidden="true">↗</span></h3><p>Rebranding, mobile fixes and form setup for a publishing services site.</p></a><a class="site" href="https://splitano.com/" target="_blank" rel="noopener"><h3>Splitano <span aria-hidden="true">↗</span></h3><p>Website for a bill payment service, with email form handling.</p></a><a class="site" href="https://theventchamps.com/" target="_blank" rel="noopener"><h3>The Vent Champs <span aria-hidden="true">↗</span></h3><p>Site for an air duct, dryer vent and chimney cleaning business.</p></a><a class="site" href="https://ribusinesssolutions.com/" target="_blank" rel="noopener"><h3>RI Business Solutions <span aria-hidden="true">↗</span></h3><p>Website for a business services firm.</p></a><a class="site" href="https://oeconomusfz.com/" target="_blank" rel="noopener"><h3>Oeconomus Group <span aria-hidden="true">↗</span></h3><p>Company site for a global products and business services group.</p></a><a class="site" href="https://lawngreen-lemur-587834.hostingersite.com/" target="_blank" rel="noopener"><h3>Nida Syed Art <span aria-hidden="true">↗</span></h3><p>Online art store.</p></a><a class="site" href="https://palegreen-deer-105473.hostingersite.com/" target="_blank" rel="noopener"><h3>Dollarmuch <span aria-hidden="true">↗</span></h3><p>Online store for accessories and electronics.</p></a><a class="site" href="https://darkcyan-giraffe-221762.hostingersite.com/" target="_blank" rel="noopener"><h3>Freedom Coatings <span aria-hidden="true">↗</span></h3><p>Site for a custom powder coating business.</p></a><a class="site" href="https://powderblue-spoonbill-364294.hostingersite.com/" target="_blank" rel="noopener"><h3>Pearl White Dental Clinic <span aria-hidden="true">↗</span></h3><p>Dental clinic site with appointment booking call to action.</p></a><a class="site" href="https://mediumseagreen-emu-907499.hostingersite.com/" target="_blank" rel="noopener"><h3>FK Engineering <span aria-hidden="true">↗</span></h3><p>Site for a laboratory equipment supplier.</p></a><a class="site" href="https://dig-edc.com/" target="_blank" rel="noopener"><h3>Dig Everyday Carry <span aria-hidden="true">↗</span></h3><p>Online store for wallets, leather goods and everyday carry accessories.</p></a><a class="site" href="https://misq.store/" target="_blank" rel="noopener"><h3>Misq <span aria-hidden="true">↗</span></h3><p>Online apparel store.</p></a><a class="site" href="https://hargonics.com/" target="_blank" rel="noopener"><h3>Hargonics <span aria-hidden="true">↗</span></h3><p>Online store for wellness products.</p></a><a class="site" href="https://mediumslateblue-mouse-634860.hostingersite.com/" target="_blank" rel="noopener"><h3>Andy Stein <span aria-hidden="true">↗</span></h3><p>Author website.</p></a><a class="site" href="https://brown-echidna-643307.hostingersite.com/" target="_blank" rel="noopener"><h3>Trust Crypto Mania <span aria-hidden="true">↗</span></h3><p>Site for cryptocurrency courses.</p></a></div></section>
+<section id="experience"><div class="wrap"><h2>Experience</h2><article class="row"><div class="name"><h4>Systemapic</h4><p class="note">2026 to present</p></div><div><p class="role">Junior Software Developer</p><ul><li>Contributed to client and internal projects covering automation, CRM configuration and AI web applications.</li><li>Built AI-powered web apps for visualising automation workflows and qualifying leads.</li><li>Maintained and troubleshot Make.com automations for clients, investigating errors, stabilising workflows and improving reliability.</li><li>Developed an AI case study generation and publishing system integrated with ClickUp, an AI blog agent and a RAG-based knowledge-base chatbot.</li><li>Set up and restructured email campaign automations and configured CRM workflows and white-labelling in GoHighLevel.</li></ul></div></article><article class="row"><div class="name"><h4>Self-employed</h4><p class="note">2021 to present</p></div><div><p class="role">Freelance Web Developer</p><ul><li>Built and delivered client websites and backend features.</li><li>Managed projects independently from requirements to delivery.</li></ul></div></article></div></section>
+<section id="education"><div class="wrap"><h2>Education</h2><article class="row"><div class="name"><h4>FAST-NUCES</h4><p class="note">Aug 2023 to Jun 2027 (expected)</p></div><div><p class="role">BS Financial Technologies, CGPA 3.54, 7 semesters completed</p></div></article><article class="row"><div class="name"><h4>SM Government Science College</h4><p class="note">2021 to 2023</p></div><div><p class="role">Intermediate, Pre-Engineering</p></div></article><article class="row"><div class="name"><h4>Karachi Public School</h4><p class="note">2021</p></div><div><p class="role">Matriculation</p></div></article></div></section>
+<section id="skills"><div class="wrap"><h2>Skills</h2><dl><div><dt>Languages</dt><dd>Python, JavaScript, TypeScript, SQL, PHP, C#, HTML, CSS</dd></div><div><dt>Front end</dt><dd>React, Next.js, Tailwind CSS, React Flow, shadcn/ui, WordPress, Shopify Liquid</dd></div><div><dt>Back end</dt><dd>Node.js, Express, FastAPI, Flask, REST APIs, Webhooks</dd></div><div><dt>Automation</dt><dd>Make.com, n8n, Zapier</dd></div><div><dt>AI</dt><dd>AI agents, RAG chatbots, LLM integration, Speaker verification, scikit-learn</dd></div><div><dt>Data</dt><dd>PostgreSQL, Supabase, SQLite, Database design</dd></div><div><dt>Business tools</dt><dd>GoHighLevel, ClickUp, Monday.com</dd></div><div><dt>Tools</dt><dd>Git, GitHub Actions, Vercel, Unity</dd></div></dl></div></section>
+<section id="websites"><div class="wrap"><h2>Client websites</h2><ul class="sites"><li><a href="https://www.markcentralpro.com/" target="_blank" rel="noopener">Mark Central Pro</a><p>Trademark and business services site with a multi-step inquiry form and a rebrand.</p></li><li><a href="https://flobookpublishers.com/" target="_blank" rel="noopener">FLO Book Publishers</a><p>Publishing services site with email lead forms and speed optimisation.</p></li><li><a href="https://usautoandtire.com/" target="_blank" rel="noopener">US Auto and Tire</a><p>Auto repair site with service pages and a protected appointment form.</p></li><li><a href="https://talecraftpublishers.com/" target="_blank" rel="noopener">Talecraft Publishers</a><p>Rebranding, mobile fixes and form setup for a publishing services site.</p></li><li><a href="https://splitano.com/" target="_blank" rel="noopener">Splitano</a><p>Website for a bill payment service, with email form handling.</p></li><li><a href="https://theventchamps.com/" target="_blank" rel="noopener">The Vent Champs</a><p>Site for an air duct, dryer vent and chimney cleaning business.</p></li><li><a href="https://ribusinesssolutions.com/" target="_blank" rel="noopener">RI Business Solutions</a><p>Website for a business services firm.</p></li><li><a href="https://oeconomusfz.com/" target="_blank" rel="noopener">Oeconomus Group</a><p>Company site for a global products and business services group.</p></li><li><a href="https://lawngreen-lemur-587834.hostingersite.com/" target="_blank" rel="noopener">Nida Syed Art</a><p>Online art store.</p></li><li><a href="https://palegreen-deer-105473.hostingersite.com/" target="_blank" rel="noopener">Dollarmuch</a><p>Online store for accessories and electronics.</p></li><li><a href="https://darkcyan-giraffe-221762.hostingersite.com/" target="_blank" rel="noopener">Freedom Coatings</a><p>Site for a custom powder coating business.</p></li><li><a href="https://powderblue-spoonbill-364294.hostingersite.com/" target="_blank" rel="noopener">Pearl White Dental Clinic</a><p>Dental clinic site with appointment booking call to action.</p></li><li><a href="https://mediumseagreen-emu-907499.hostingersite.com/" target="_blank" rel="noopener">FK Engineering</a><p>Site for a laboratory equipment supplier.</p></li><li><a href="https://dig-edc.com/" target="_blank" rel="noopener">Dig Everyday Carry</a><p>Online store for wallets, leather goods and everyday carry accessories.</p></li><li><a href="https://misq.store/" target="_blank" rel="noopener">Misq</a><p>Online apparel store.</p></li><li><a href="https://hargonics.com/" target="_blank" rel="noopener">Hargonics</a><p>Online store for wellness products.</p></li><li><a href="https://mediumslateblue-mouse-634860.hostingersite.com/" target="_blank" rel="noopener">Andy Stein</a><p>Author website.</p></li><li><a href="https://brown-echidna-643307.hostingersite.com/" target="_blank" rel="noopener">Trust Crypto Mania</a><p>Site for cryptocurrency courses.</p></li></ul></div></section>
 </main>
-<footer class="wrap" id="contact">
-  <h2>Get in touch</h2>
-  <p>Have a project or a role in mind? Email is the quickest way to reach me.</p>
-  <div class="actions"><a class="btn primary" href="mailto:zohaib17.10@outlook.com">Email me</a><a class="btn" href="https://github.com/zohaib1710" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/syed-zohaib-tirmizi-408673228" target="_blank" rel="noopener">LinkedIn</a></div>
-  <small><a href="mailto:zohaib17.10@outlook.com">zohaib17.10@outlook.com</a></small>
-</footer>
-<script>
-var r=document.documentElement,b=document.getElementById('theme');
-function dark(){return r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
-function label(){b.textContent=dark()?'Light':'Dark';b.setAttribute('aria-label','Switch to '+(dark()?'light':'dark')+' mode')}
-b.onclick=function(){r.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(x){}label()};
-label();
-</script>
+<footer id="contact"><div class="wrap">
+  <h2>Have a project or a role in mind?</h2>
+  <a class="mail" href="mailto:zohaib17.10@outlook.com">zohaib17.10@outlook.com</a>
+  <div class="contact"><a href="https://github.com/zohaib1710" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/syed-zohaib-tirmizi-408673228" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></footer>
 </body>
 </html>
